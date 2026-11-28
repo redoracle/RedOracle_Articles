@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:9ab109d9259060d2dca183a17bf87eaa72183a622d70addc99ffd8e0b231781b",
-  "total": 511,
+  "revision": "sha256:5f3b086642977b4e44fbb371cf599ad76c806a168fcf990e382393cfe57adf7c",
+  "total": 512,
   "articles": [
+    {
+      "slug": "hackers-exploit-two-geoserver-flaws-as-researchers-warn-of",
+      "file": "hackers-exploit-two-geoserver-flaws-as-researchers-warn-of.md",
+      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "description": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "date": "2026-11-28",
+      "id": "hackers-exploit-two-geoserver-flaws-as-researchers-warn-of-2026-11-28",
+      "categories": [],
+      "tags": [
+        "2026",
+        "geoserver",
+        "vulnerabilities",
+        "code",
+        "flaws",
+        "unauthenticated",
+        "allowing",
+        "admin",
+        "execution",
+        "newly"
+      ],
+      "url": "https://redoracle.com/News/hackers-exploit-two-geoserver-flaws-as-researchers-warn-of.html",
+      "image": "https://storage.googleapis.com/red_articles/hackers-exploit-two-geoserver-flaws-as-researchers-warn-of.avif",
+      "searchText": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains At a glance Threat actors are actively exploiting a vulnerability chain in GeoServer that leads to unauthenticated remote code execution (RCE) [1, 2]. This critical sequence leverages three distinct flaws: an arbitrary file read and SSRF issue (CVE-2026-120705), a hard-coded signing key enabling administrative cookie forgery (CVE-2026-129245), and an improper code generation bug allowing administrative code execution (CVE-2026-120704) [1]. Patches for these vulnerabilities are immediately available in GeoServer versions 3.0.2, 2.28.6, and 2.27.7 [3]. What happened Security researchers at WatchTowr have observed active exploitation attempts targeting GeoServer instances in the wild [1, 2, 3]. Attackers probe vulnerable systems by sending error-based exploit payloads [1, 2]. Their method involves creating stored queries, verifying successful creation, then promptly deleting them to validate system vulnerability [1, 3]. This activity was detected against the global honeypot network operated by WatchTowr [1, 3]. GeoServer released security updates on November 24, 2026, in response to these findings [1]. Patches addressing these vulnerabilities are available in GeoServer versions 3.0.2, 2.28.6, and 2.27.7 [1, 3]. Why it matters The significance of these GeoServer vulnerabilities lies in their ability to be chained together to achieve unauthenticated remote code execution [2]. An attacker combines an arbitrary file read flaw, the capacity to forge administrative cookies due to a hard-coded signing key, and a defect allowing administrative code execution [1]. This combination bypasses typical security restrictions. It enables interaction with internal services, retrieval of stored secrets, and ultimately arbitrary code execution on affected systems without prior authentication [1]. Such an outcome represents a severe compromise, potentially leading to full system control. Technical details The unauthenticated RCE chain is composed of three specific vulnerabilities [1]: CVE-2026-120705 : This is an arbitrary file read vulnerability, which can also enable Server-Side Request Forgery (SSRF) [1]. An attacker could exploit this to access sensitive files on the server or make requests to internal services from the compromised GeoServer instance. CVE-2026-129245 : This vulnerability stems from a hard-coded signing key [1]. This key allows an attacker to forge administrative authentication cookies, effectively granting them administrative privileges without needing to authenticate legitimately. CVE-2026-120704 : This flaw involves improper code generation, which an attacker can leverage to execute arbitrary code with administrative privileges [1]. Once administrative access is gained through the forged cookie, this vulnerability provides the final step for remote code execution. When combined, these vulnerabilities allow an attacker to progress from an initial unauthenticated state to executing arbitrary code on the target GeoServer instance [1]. What defenders should do Given the active exploitation, organizations operating GeoServer instances should prioritize patching [3]. The GeoServer project has released updates that address these vulnerabilities [1]. Defenders should immediately update their GeoServer installations to one of the following patched versions: GeoServer 3.0.2 [1, 3] GeoServer 2.28.6 [1, 3] GeoServer 2.27.7 [1, 3] Updating to these versions will remediate the arbitrary file read, cookie forgery, and code execution vulnerabilities, protecting systems from the observed unauthenticated RCE chains [1]. References 1. Hackers Exploit Two GeoServer Flaws as Researchers ..., thehackernews.com 2. Two Newly Disclosed GeoServer Vulnerabilities Under Attack, securityweek.com 3. Patch now! Hackers target pair of GeoServer vulnerabilities just days after disclosure, cyberdaily.au",
+      "readingTime": 3,
+      "contentHash": "sha256:6ffaf5f443a4c0047eb09818db4cd416756adbe9a48bbedd60d8611dfdc483c5"
+    },
     {
       "slug": "software-giant-sap-confirms-cyber-incident-amid-reports-of-source-code",
       "file": "software-giant-sap-confirms-cyber-incident-amid-reports-of-source-code.md",
