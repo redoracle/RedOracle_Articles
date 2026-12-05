@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:6f6ac4ffbe659f7c515c197b92f5557d0017b1691fea273a5fb33acfc1e120a0",
-  "total": 518,
+  "revision": "sha256:8ec1d69ab00616522c5d7411a0b4950a92bd9a1fa49be37b3d202836ca68695d",
+  "total": 519,
   "articles": [
+    {
+      "slug": "doordash-says-customer-data-exposed-in-ai-assisted-breach",
+      "file": "doordash-says-customer-data-exposed-in-ai-assisted-breach.md",
+      "title": "DoorDash says customer data exposed in AI-assisted breach",
+      "description": "DoorDash says customer data exposed in AI-assisted breach",
+      "date": "2026-12-05",
+      "id": "doordash-says-customer-data-exposed-in-ai-assisted-breach-2026-12-05",
+      "categories": [],
+      "tags": [
+        "breach",
+        "tools",
+        "doordash",
+        "details",
+        "exposed",
+        "data",
+        "information",
+        "contact",
+        "attack",
+        "customer"
+      ],
+      "url": "https://redoracle.com/News/doordash-says-customer-data-exposed-in-ai-assisted-breach.html",
+      "image": "https://storage.googleapis.com/red_articles/doordash-says-customer-data-exposed-in-ai-assisted-breach.avif",
+      "searchText": "DoorDash says customer data exposed in AI-assisted breach DoorDash Data Breach: AI-Assisted Attack Exposes Customer Information At a glance DoorDash has disclosed a data breach involving AI-assisted tools that exposed user contact information. The breach was discovered in November, with attackers having accessed the system between October 22 and November 25. Exposed data includes names, email addresses, phone numbers, and delivery locations. Passwords and payment card information were not compromised. DoorDash has notified affected users and engaged an independent cybersecurity firm to assist in the investigation. What happened The breach was carried out using automated AI tools to exploit a vulnerability in DoorDash's system. Attackers gained unauthorized access to user data, including names, email addresses, phone numbers, and delivery addresses. The company detected the intrusion in November and took immediate action to contain it, patching the affected systems and notifying users. Confirmed impact The confirmed impact of the breach includes the exposure of user contact information such as names, email addresses, phone numbers, and delivery locations. DoorDash has not disclosed the exact number of affected users but has stated that passwords and payment card details were not accessed. The company has notified affected users and is working with law enforcement to investigate the incident. How the attack worked The attackers used AI-driven tools to identify and exploit a vulnerability in DoorDash's system. These tools allowed them to automate the process of probing the system and extracting user data. The use of AI in this attack highlights the evolving nature of cyber threats and the need for companies to stay vigilant and adapt their security measures accordingly. What defenders should do While the sources do not provide specific actionable advice, it is generally recommended that companies: - Regularly update and patch their systems to address known vulnerabilities. - Implement robust access controls and authentication mechanisms. - Monitor their systems for unusual activity and have incident response plans in place. - Educate users about the risks of phishing and social engineering attacks. What remains unknown The sources do not mention any unresolved information or questions related to the breach. The company has not disclosed the exact number of affected users or the specific vulnerability that was exploited. However, DoorDash has stated that it has no evidence to identify the threat actor behind the attack. References 1. DoorDash Discloses AI-Assisted Data Breach Exposing User Contact Information, techgenyz.com 2. DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses, livemint.com 3. DoorDash User Information Compromised in AI-Assisted Attack, securityweek.com",
+      "readingTime": 2,
+      "contentHash": "sha256:d589ea9517003435faf0faf7bc68927572d2aa390e41a4b6d91241df4cb2b95b"
+    },
     {
       "slug": "vbulletin2shell-exploit-lets-hackers-gain-remote-code-execution-without",
       "file": "vbulletin2shell-exploit-lets-hackers-gain-remote-code-execution-without.md",
