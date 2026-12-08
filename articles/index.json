@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:615ba211327a56556b84ffc585da10277acfa22cdd829899f3fddb93c59ced6b",
-  "total": 522,
+  "revision": "sha256:36e441d21ddcd3025029e2d98a2cd97514035008e7649ae708157ad8da36d13d",
+  "total": 523,
   "articles": [
+    {
+      "slug": "ai-cyberattacks-give-hackers-a-faster-cheaper-way-to-target-businesses",
+      "file": "ai-cyberattacks-give-hackers-a-faster-cheaper-way-to-target-businesses.md",
+      "title": "AI Cyberattacks Give Hackers A Faster, Cheaper Way To Target Businesses, How To Stay Safe",
+      "description": "AI Cyberattacks Give Hackers A Faster, Cheaper Way To Target Businesses, How To Stay Safe",
+      "date": "2026-12-08",
+      "id": "ai-cyberattacks-give-hackers-a-faster-cheaper-way-to-target-businesses-2026-12-08",
+      "categories": [],
+      "tags": [
+        "networks",
+        "tools",
+        "wormgpt",
+        "llms",
+        "across",
+        "polymorphic",
+        "malware",
+        "script",
+        "kiddies",
+        "like"
+      ],
+      "url": "https://redoracle.com/News/ai-cyberattacks-give-hackers-a-faster-cheaper-way-to-target-businesses.html",
+      "image": "https://storage.googleapis.com/red_articles/ai-cyberattacks-give-hackers-a-faster-cheaper-way-to-target-businesses.avif",
+      "searchText": "AI Cyberattacks Give Hackers A Faster, Cheaper Way To Target Businesses, How To Stay Safe AI Cyberattacks Give Hackers A Faster, Cheaper Way To Target Businesses, How To Stay Safe At a glance AI cyberattacks are driving cybersecurity costs higher as vulnerabilities surge. Approximately 17,000 new software vulnerabilities were tracked in October 2026, compared with 4,000 a year earlier, according to figures cited by CrowdStrike. AI tools reduce the time between vulnerability disclosure and exploitation from months to minutes. What happened Cybercriminals are weaponizing artificial intelligence (AI) across every attack phase. Large language models (LLMs) craft hyper-personalized phishing emails by scraping targets' social media profiles and professional networks. Generative adversarial networks (GAN) produce deepfake audio and video to bypass multi-factor authentication. Automated tools like WormGPT enable script kiddies to launch polymorphic malware that evolves to evade signature-based detection. Why it matters The impact on businesses is significant, with cybersecurity costs rising sharply. Investment in offensive cybersecurity is accelerating, with startup Twenty securing $130 million across two funding rounds in 2026, including a $100 million Series B at a $1 billion valuation. Technical details AI tools are being used to automate and enhance various stages of cyberattacks. From reconnaissance to exploitation, AI is making it easier for attackers to identify vulnerabilities and launch sophisticated attacks. The use of AI in cyberattacks is not just limited to phishing and malware; it's also being used to create deepfakes and bypass security measures. What defenders should do Businesses need to stay vigilant and adapt their cybersecurity strategies to counter AI-powered threats. This includes: - Implementing AI-driven security solutions that can analyze vast amounts of data in real time to identify anomalies and potential threats. - Educating and training employees on AI-driven threats to reduce the risk of internal vulnerabilities. - Fostering a culture of security awareness and providing regular updates on the latest AI-powered threats. What remains unknown The full extent of AI's impact on cybersecurity is still unknown. As AI technology continues to evolve, it's likely that we'll see new and more sophisticated attack methods. Defenders will need to stay ahead of the curve, continuously updating their strategies and tools to counter these emerging threats. References 1. AI cyberattacks drive cybersecurity costs higher as vulnerabilities surge, beinsure.com 2. 4 expert security tips for navigating AI-powered cyber threats, zdnet.com 3. Navigating AI-powered cyber threats in 2025: 4 expert security tips for businesses, zdnet.com Related articles - Cyber Threats and Tools Weekly Insights - Uncovering Microsoft Copilot's Security Flaw - Uncovering the Nvidia GPU Smuggling Network - RailTel Bets on Hardware, AI, and Overseas Expansion to Strengthen Cyber Resilience - Microsoft updates Zero Trust for AI with AI pillar and DevSecOps guidance",
+      "readingTime": 3,
+      "contentHash": "sha256:5cbebdbffa2c12e326e6d53c466001d7cb6567f67d206f581e03de05d7b7cf0c"
+    },
     {
       "slug": "an-ai-tool-called-artex-can-automate-cyberattacks-hackers-tied-to-china",
       "file": "an-ai-tool-called-artex-can-automate-cyberattacks-hackers-tied-to-china.md",
