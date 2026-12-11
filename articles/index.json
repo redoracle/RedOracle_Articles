@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:43153410e15223036c5ac23b830031653990bb832138e7d9d426b85ea0e517f9",
-  "total": 526,
+  "revision": "sha256:5ac091ffae598e2f1b4118adb5f649774df1e4e545328461c2e95d845330050b",
+  "total": 527,
   "articles": [
+    {
+      "slug": "microsoft-issues-urgent-guidance-after-critical-iis-vulnerability-comes",
+      "file": "microsoft-issues-urgent-guidance-after-critical-iis-vulnerability-comes.md",
+      "title": "Microsoft issues urgent guidance after critical IIS vulnerability comes under active exploitation",
+      "description": "Microsoft issues urgent guidance after critical IIS vulnerability comes under active exploitation",
+      "date": "2026-12-11",
+      "id": "microsoft-issues-urgent-guidance-after-critical-iis-vulnerability-comes-2026-12-11",
+      "categories": [],
+      "tags": [
+        "2026",
+        "105519",
+        "vulnerability",
+        "microsoft",
+        "exploited",
+        "update",
+        "released",
+        "december",
+        "cvss",
+        "score"
+      ],
+      "url": "https://redoracle.com/News/microsoft-issues-urgent-guidance-after-critical-iis-vulnerability-comes.html",
+      "image": "https://storage.googleapis.com/red_articles/microsoft-issues-urgent-guidance-after-critical-iis-vulnerability-comes.avif",
+      "searchText": "Microsoft issues urgent guidance after critical IIS vulnerability comes under active exploitation Microsoft issues urgent guidance after critical IIS vulnerability comes under active exploitation At a glance Microsoft released an out of band emergency update for CVE-2026-105519 on December 10, 2026 [3]. This critical flaw affects internet facing IIS servers and systems hosting sensitive applications [2]. The vulnerability allows unauthenticated attackers to bypass application access restrictions [2]. It is being actively exploited by threat actors [3]. CISA added CVE-2026-105519 to its Known Exploited Vulnerabilities (KEV) catalogue [2]. What happened Microsoft announced the emergency patch for CVE-2026-105519 on December 10, 2026 [3]. This move came two days after the company patched a separately tracked vulnerability known as NemesIIS, CVE-2026-142748 [1]. The new update was necessary because details of the exploit had already been made public and real world attacks were confirmed [2]. The specific flaw enables an unauthenticated bypass of access restrictions without login credentials [2]. Exploitation of this vulnerability requires the affected application to use ASP.NET Forms authentication [3]. Microsoft urged organizations to prioritize internet facing servers for immediate remediation [3]. The company also advised checking systems for signs of compromise before deployment [3]. Why it matters The vulnerability carries a CVSS 3.1 score of 8.1, marking it as Critical [2]. Active exploitation is confirmed by Microsoft and other sources [1]. CISA has set a December 13 remediation deadline for federal agencies regarding this specific CVE [2]. This designation means the flaw poses an immediate threat to internet exposed infrastructure [2]. The situation is compounded by the separate NemesIIS vulnerability, CVE-2026-142748, which was fixed in a regular December 8 update with a CVSS score of 9.8 [2]. While distinct, both issues highlight ongoing risks to Windows Server environments hosting web applications. The KEV catalogue addition signals that federal compliance requirements now mandate fixing this vulnerability by the specified deadline [2]. Technical details The root cause lies in a flaw within IIS's path equivalence parsing logic [2]. Simply sending a specially crafted request enables a remote attack without authentication or user involvement [2]. This mechanism allows attackers to bypass some application access restrictions [3]. Depending on configuration, exploitation could expose sensitive information or lead to denial of service [3]. The specific technical condition for exploitation requires the target application to utilize ASP.NET Forms authentication [3]. Rotating keys alone does not remove attacker access or replace the security update necessary to close this gap [3]. The flaw impacts IIS versions on Windows and Windows Server, affecting the platform used for corporate websites and internal business applications [2]. What defenders should do Defenders should install the latest updates fully as soon as possible [3]. For affected systems, Microsoft released KB5143580 for Windows Server 2025 as part of the fix for CVE-2026-105519 [2]. Organizations must prioritize exposed systems first [3]. This includes internet facing IIS servers accessible from outside the organization and those hosting sensitive data or business critical applications [3]. If a server may have been compromised, defenders should investigate and remediate the affected system immediately [3]. Microsoft notes that rotating keys alone does not remove attacker access or replace the security update required to patch the vulnerability [3]. Customers are advised to start with internet facing IIS servers and systems hosting sensitive applications before updating remaining affected systems [3]. Monitoring CISA KEV guidance remains essential for federal compliance and overall risk management [2]. References 1. Microsoft rushes out second IIS fix for another exploited bug, itnews.com.au 2. Microsoft Issues Rare Emergency Patch for Critical IIS Vulnerability, Confirms Active Exploitation, finance.biggo.com 3. Customer guidance for the out-of-band IIS security update CVE-2026-105519, microsoft.com Related articles - Russian hackers Star Blizzard expand targeting, change up tactics to reach Ukraine and beyond - NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks - Daily Cybersecurity and Cyberattack Trend Watch (Execution Date: October 18, 2026) - Zyxel and Veeam Flaws Under Active Exploitation With Command and SYSTEM Access - Lazarus Group Deploys Fake Job Offers With Windows Zero-Day in Operation Dream Job",
+      "readingTime": 4,
+      "contentHash": "sha256:3c1cd6cc1b431037ced24941fb4f9fe3aac8ba5320434cfbe95b063cde57bc52"
+    },
     {
       "slug": "how-to-mitigate-the-exchange-zero-day-cve-2026-145693-before-microsofts",
       "file": "how-to-mitigate-the-exchange-zero-day-cve-2026-145693-before-microsofts.md",
