@@ -1,10 +1,10 @@
 ---
 title: "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
-date: "2026-12-10"
-lastUpdated: "2026-12-10"
-dateModified: "2026-12-10"
+date: "2026-12-14"
+lastUpdated: "2026-12-14"
+dateModified: "2026-12-14"
 description: "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
-tags: ["vulnerability", "microsoft", "code", "2026", "142748", "injection", "allow", "unauthenticated", "remote", "execution"]
+tags: ["breached", "entities", "microsoft", "2026", "hackers", "nasa", "142748", "among", "nearly", "government"]
 schema-type: "NewsArticle"
 ---
 
@@ -12,35 +12,38 @@ schema-type: "NewsArticle"
 
 ## At a glance
 
-A critical security vulnerability impacting Microsoft.NET Framework and ASP.NET on Internet Information Services (IIS) servers requires immediate attention [[1](#ref-1)]. Tracked as [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) and known as NemesIIS, the flaw carries a high severity rating and enables unauthenticated remote code execution [[1](#ref-1)], [[2](#ref-2)]. Threat actors can exploit the defect by sending a specially crafted HTTP request to an affected IIS or ASP.NET server [[1](#ref-1)].
+A critical vulnerability in Microsoft Internet Information Services (IIS), identified as [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) (NemesIIS), has been exploited by AI-powered hackers to breach nearly 80 U.S. federal, state, and local government bodies. Victims include NASA and the Department of Energy. The attackers utilized an agentic offensive framework called ARTEX to orchestrate these attacks with speed and efficiency.
 
-## What happened
+## Affected systems
 
-Security researchers and government agencies observed active exploitation of [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) in the wild [[2](#ref-2)], [[3](#ref-3)]. Exploitation began shortly after Microsoft rolled out patches and public disclosures were made [[2](#ref-2)]. Organizations, including UK firms advised by the National Cyber Security Centre, were urged to take immediate action as agencies monitored active exploitation [[1](#ref-1)], [[3](#ref-3)].
+The vulnerability impacts various government websites and online services powered by IIS servers. The list of victims comprises high-profile agencies such as NASA, the Department of Energy, the U.S. Patent Office, the National Park Service, Oak Ridge National Laboratory, and the Nevada National Security Site. Maryland declared a state of emergency due to the cyberattack on its unemployment insurance portal.
 
-## Why it matters
+## Vulnerability details
 
-The vulnerability poses a severe operational risk because successful exploitation allows unauthenticated attackers to achieve remote code execution on target infrastructure [[1](#ref-1)]. This capability allows cyber threat actors to steal sensitive data and cause significant disruptions to online services [[1](#ref-1)]. Because the defect affects default applications and standard IIS configurations, a wide surface area of servers facing the internet remains at risk [[1](#ref-1)].
+[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748), also known as NemesIIS, is a code-injection flaw in classic ASP.NET on.NET Framework. This vulnerability allows an unauthenticated remote attacker to execute arbitrary code on affected servers. Microsoft patched the flaw on December 8, 2026. A public proof of concept appeared on GitHub the following day, enabling widespread exploitation.
 
-## Technical details
+## Exploitation status
 
-The Microsoft.NET vulnerability ([CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)) is a code injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS or ASP.NET server [[1](#ref-1)]. The security defect impacts ASP.NET hosted on the Microsoft.NET Framework across Internet Information Services environments [[1](#ref-1)].
+Active exploitation began immediately after disclosure, with attackers using AI tools to accelerate intrusions. Exposed records from hacker logs indicate that credentials and mailbox files have been stolen from NASA. The full extent of the breaches across other agencies remains unclear.
 
-## What defenders should do
+## Mitigation and detection
 
-Defenders must apply the available Microsoft security updates and restart affected systems immediately, prioritizing IIS servers exposed to the internet and hosts running default configurations [[1](#ref-1)]. Because attackers can still target systems that have not been updated, patching and system restarts remain critical mitigation steps for any affected IIS or ASP.NET server [[1](#ref-1)].
+Organizations should apply the Microsoft security update addressing [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) immediately. Use Microsoft Defender Vulnerability Management to identify and remediate affected devices. Implement web application firewalls (WAFs) and content delivery networks (CDNs) to protect against exploitation attempts. Monitor server logs for suspicious activity or unauthorized access attempts. Consider disabling classic ASP.NET on IIS servers if it is not required for business operations. These steps reduce exposure to the NemesIIS vulnerability and help prevent potential breaches.
 ## References
 
-1. <a id="ref-1"></a>[Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching), cisa.gov
-2. <a id="ref-2"></a>[Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure](https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/), securityweek.com
-3. <a id="ref-3"></a>[Microsoft warning over 'critical vulnerability' as UK firms urged to take 'immediate action'](https://www.mirror.co.uk/news/uk-news/microsoft-uk-vulnerability-security-warning-37961496), mirror.co.uk
+1. <a id="ref-1"></a>[Microsoft IIS Flaw Let AI Hackers Breach NASA And U.S. Nuclear Lab](https://hothardware.com/news/microsoft-iis-flaw-let-ai-hackers-breach-nasa-and-us-nuclear-lab), hothardware.com
+2. <a id="ref-2"></a>[AI-Powered Cyberattacks Hit Nearly 80 US Government Bodies: Report](https://www.outlookindia.com/international/ai-hacking-wave-nasa-us-government-microsoft-iis-cyberattack), outlookindia.com
+3. <a id="ref-3"></a>[Hackers Breach NASA and Nearly 80 More US Agencies](https://www.altcoinbuzz.io/hackers-nasa-microsoft-iis-flaw), altcoinbuzz.io
+4. <a id="ref-4"></a>[How AI helped hackers target NASA and 80 other US govt agencies](https://invezz.com/news/2026/12/14/how-ai-helped-hackers-target-nasa-and-80-other-us-govt-agencies/), invezz.com
+5. <a id="ref-5"></a>[Scores of US Government Sites Compromised by NemesIIS and ARTEX](https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/), infosecurity-magazine.com
+6. <a id="ref-6"></a>[Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/), microsoft.com
 
 ## Related articles
 
+- [Microsoft issues urgent guidance after critical IIS vulnerability comes under active exploitation](https://redoracle.com/News/microsoft-issues-urgent-guidance-after-critical-iis-vulnerability-comes.html)
 - [NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks](https://redoracle.com/News/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks.html)
 - [How to Mitigate the Exchange Zero-Day CVE-2026-145693 Before Microsoft’s Patch](https://redoracle.com/News/how-to-mitigate-the-exchange-zero-day-cve-2026-145693-before-microsofts.html)
 - [CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks](https://redoracle.com/News/cisa-warns-of-microsoft-azure-api-authorization-vulnerability-exploited.html)
-- [Microsoft 365 phishing alert 2026: Hackers send fake outage emails, warn users of 24-hour deadline](https://redoracle.com/News/microsoft-365-phishing-alert-2026-hackers-send-fake-outage-emails-warn.html)
 - [CVE-2026-96940: Microsoft Fixes Exchange Server Flaw For Which Exploitation Is More Likely](https://redoracle.com/News/cve-2026-96940-microsoft-fixes-exchange-server-flaw-for-which.html)
 
 
@@ -49,7 +52,7 @@ Defenders must apply the available Microsoft security updates and restart affect
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   "headline": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-  "datePublished": "2026-12-10",
+  "datePublished": "2026-12-14",
   "author": {
     "@type": "Organization",
     "name": "RedOracle"
@@ -58,6 +61,6 @@ Defenders must apply the available Microsoft security updates and restart affect
     "@type": "Organization",
     "name": "RedOracle"
   },
-  "dateModified": "2026-12-10"
+  "dateModified": "2026-12-14"
 }
 </script>
