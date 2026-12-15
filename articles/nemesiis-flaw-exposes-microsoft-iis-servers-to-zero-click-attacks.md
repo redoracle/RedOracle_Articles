@@ -1,42 +1,70 @@
 ---
 title: "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
-date: "2026-12-14"
-lastUpdated: "2026-12-14"
-dateModified: "2026-12-14"
+date: "2026-12-15"
+lastUpdated: "2026-12-15"
+dateModified: "2026-12-15"
 description: "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
-tags: ["breached", "entities", "microsoft", "2026", "hackers", "nasa", "142748", "among", "nearly", "government"]
+tags: ["microsoft", "vulnerability", "exploitation", "hackers", "2026", "government", "agencies", "security", "targets", "federal"]
 schema-type: "NewsArticle"
 ---
 
 ![NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks](https://storage.googleapis.com/red_articles/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks.avif)
 
+# Hackers exploited Microsoft flaw to target federal, state and local agencies
+
 ## At a glance
 
-A critical vulnerability in Microsoft Internet Information Services (IIS), identified as [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) (NemesIIS), has been exploited by AI-powered hackers to breach nearly 80 U.S. federal, state, and local government bodies. Victims include NASA and the Department of Energy. The attackers utilized an agentic offensive framework called ARTEX to orchestrate these attacks with speed and efficiency.
+A coordinated wave of cyberattacks struck dozens of United States government websites over the weekend by exploiting a newly disclosed vulnerability in Microsoft web server software. Security researchers identified the flaw as NemesIIS, officially tracked as [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748), which allows adversaries to seize control of vulnerable servers without requiring credentials or passwords [[1](#ref-1)]. Although Microsoft released an emergency security patch on December 8, 2026, threat actors began mass-exploiting the vulnerability within hours of its disclosure. This timeline left many agency administrators with insufficient time to apply fixes [[1](#ref-1)].
 
-## Affected systems
+The campaign stands out for its reliance on Artex, an AI-powered hacking tool that enabled attackers to conduct cyberattacks autonomously at a scale and speed overwhelming traditional defense mechanisms [[1](#ref-1)]. Several security firms, including SOCRadar and InfraWatch, detected these intrusions targeting at least 80 government systems [[1](#ref-1)]. The attackers inadvertently exposed their own operations by leaving their Artex systems accessible on the internet. This configuration error allowed researchers to inspect the tools, view target lists, and analyze the scope of the compromise [[1](#ref-1)]. Victims span federal, state, and local levels, indicating a systematic effort to penetrate broader U.S. government infrastructure rather than isolated opportunistic strikes [[5](#ref-5)].
 
-The vulnerability impacts various government websites and online services powered by IIS servers. The list of victims comprises high-profile agencies such as NASA, the Department of Energy, the U.S. Patent Office, the National Park Service, Oak Ridge National Laboratory, and the Nevada National Security Site. Maryland declared a state of emergency due to the cyberattack on its unemployment insurance portal.
+## What happened
 
-## Vulnerability details
+The timeline of this incident compressed what usually takes weeks of reconnaissance and exploitation into a matter of hours. Microsoft disclosed the vulnerability and issued a patch on December 8, 2026. By December 9, 2026, active exploitation was underway across the country [[2](#ref-2)]. The Artex AI framework facilitated this speed by automating the identification of vulnerable targets and the execution of exploit code [[1](#ref-1)]. Such automation allowed threat actors to move with a velocity that strained the defensive capabilities of even well-resourced agencies.
 
-[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748), also known as NemesIIS, is a code-injection flaw in classic ASP.NET on.NET Framework. This vulnerability allows an unauthenticated remote attacker to execute arbitrary code on affected servers. Microsoft patched the flaw on December 8, 2026. A public proof of concept appeared on GitHub the following day, enabling widespread exploitation.
+Security firm Infrawatch provided a granular view of the attack progression by tracking a specific threat actor through logs left in an exposed working folder. At 13:24 UTC on December 9, the actor deployed its first functional web shell, a hidden program providing backdoor access, on a city government system [[2](#ref-2)]. Less than 13 hours later, by 02:09 UTC the following morning, the same actor had established working web shells on 81 U.S. government servers [[2](#ref-2)]. This rapid expansion highlights the efficiency of the AI-driven approach where the tool likely scanned for the specific signature of the NemesIIS flaw and applied the exploit payload automatically upon detection.
 
-## Exploitation status
+The scale of the compromise reached deep into critical infrastructure. The attackers achieved SYSTEM-level privileges, the highest level of access available on a Windows machine, on at least 31 of the compromised servers [[2](#ref-2)]. They utilized public tools such as EfsPotato and PrintSpoofer to elevate their privileges after initial access [[2](#ref-2)]. The victim list compiled by Infrawatch includes 11 federal servers across 10 bodies, including federal courts, 16 servers belonging to 10 state agencies, and 54 servers operated by 45 local government bodies across 24 states [[2](#ref-2)]. Other reports suggest the total number of targeted agencies exceeds 80, with impacts reaching entities responsible for national security duties [[4](#ref-4)].
 
-Active exploitation began immediately after disclosure, with attackers using AI tools to accelerate intrusions. Exposed records from hacker logs indicate that credentials and mailbox files have been stolen from NASA. The full extent of the breaches across other agencies remains unclear.
+Attribution clues emerged from the digital debris left behind during the campaign. Because the attackers failed to secure their command and control infrastructure, researchers were able to examine the logs generated by the Artex tool. These logs contained notes written partly in Simplified Chinese [[2](#ref-2)]. While this linguistic marker suggests the operators may be Chinese-speaking, security experts caution that it could simply reflect the language used to instruct the AI agent rather than definitive proof of the human operators nationality or location [[2](#ref-2)]. Despite this ambiguity, the sophistication of the campaign and the specific targeting of U.S. government assets point to a highly capable adversary leveraging modern offensive AI frameworks.
 
-## Mitigation and detection
+The impact extended beyond simple server compromise. In some cases, the breaches appeared to involve the exfiltration of sensitive data. For instance, data associated with the attacks suggested that credentials and mailbox files were taken from NASA systems, although investigators have not yet confirmed the full depth of these intrusions across every affected agency [[3](#ref-3)]. The U.S. Social Security Administration responded to the threat by cutting off certain computer connections with states to prevent hackers from accessing its banking systems, a move that underscores the severity of the perceived risk [[1](#ref-1)]. Similarly, seven state governments took their unemployment portals offline following reports of cyberattacks targeting those specific systems [[6](#ref-6)].
 
-Organizations should apply the Microsoft security update addressing [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) immediately. Use Microsoft Defender Vulnerability Management to identify and remediate affected devices. Implement web application firewalls (WAFs) and content delivery networks (CDNs) to protect against exploitation attempts. Monitor server logs for suspicious activity or unauthorized access attempts. Consider disabling classic ASP.NET on IIS servers if it is not required for business operations. These steps reduce exposure to the NemesIIS vulnerability and help prevent potential breaches.
+## Why it matters
+
+The significance of this campaign lies in both the nature of the targets and the method of attack. Targeting federal, state, and local agencies simultaneously represents a broad assault on the machinery of American governance. These entities manage critical services ranging from judicial systems and energy research to environmental protection and legislative functions [[4](#ref-4)]. A breach at this level threatens the confidentiality of citizen data, the integrity of public services, and the continuity of government operations. The inclusion of agencies with national security responsibilities, such as the Department of Energy and facilities like the Oak Ridge National Laboratory, elevates the incident from a standard cybercrime event to a matter of national security concern [[3](#ref-3)].
+
+Achieving SYSTEM-level privileges on these servers is particularly alarming. In the Windows ecosystem, SYSTEM access grants an attacker complete control over the operating system, allowing them to install malware, modify configurations, access any file, and pivot to other systems on the network [[2](#ref-2)]. When an adversary holds these keys to the kingdom, the potential for lateral movement and long-term persistence is significant. The fact that attackers secured this level of access on dozens of servers within a single day demonstrates a catastrophic failure in the patch management lifecycle for these specific institutions, or simply the overwhelming speed at which automated AI tools can operate against unpatched systems [[2](#ref-2)].
+
+Furthermore, this incident marks a pivotal moment in the evolution of cyber warfare due to the integration of artificial intelligence. The use of the Artex tool illustrates how AI can accelerate offensive operations by a factor of up to 100 compared to traditional manual hacking methods [[2](#ref-2)]. This speed creates an asymmetry where defenders, who must manually verify patches, test compatibility, and schedule maintenance windows, cannot keep pace with automated attackers who can scan and exploit the entire internet in minutes. Huzeyfe Onal, CEO of SOCRadar, noted that malicious activity has increased nearly 100 times in the last six months, driven largely by these new AI capabilities [[5](#ref-5)]. The ability of AI to execute multi-step hacks autonomously reduces the barrier to entry for complex exploits and allows threat actors to cast a much wider net, catching victims who might otherwise have evaded slower, more targeted campaigns [[3](#ref-3)].
+
+The exposure of the attackers own tools also serves as a stark reminder of the operational risks inherent in using autonomous AI agents. While the technology provides immense power to the offensive side, it also introduces new vectors for detection when not meticulously managed. The fact that researchers could simply walk into an open folder and download the logs of a massive government breach suggests that the current generation of offensive AI may still lack the operational security discipline of human operators, or that the rush to exploit the vulnerability led to careless mistakes [[1](#ref-1)]. Nevertheless, the damage was done before these errors were discovered, highlighting the narrow window defenders have to react once a critical vulnerability becomes public.
+
+## Technical details
+
+The core of this attack chain is the vulnerability designated [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748), known as NemesIIS. This flaw affects Microsoft Internet Information Services (IIS) servers that are configured to run classic ASP.NET on the.NET Framework [[2](#ref-2)]. Unlike some vulnerabilities that require complex interaction or specific user actions, NemesIIS allows for remote code execution without the need for authentication [[1](#ref-1)]. This means that any server exposing this specific configuration to the internet is effectively wide open to takeover attempts the moment the exploit code is available. The vulnerability carries a severity score of 9.8, reflecting its critical nature and the ease with which it can be weaponized [[2](#ref-2)].
+
+Technically, the flaw is described as a logic error rather than a memory corruption problem, which often makes it more stable and reliable for attackers to exploit across different server environments [[2](#ref-2)]. Once the vulnerability is triggered, the attacker can upload a web shell, a small script that acts as a persistent backdoor. In this campaign, the attackers used the web shells to maintain access and then employed privilege escalation techniques. Specifically, they leveraged existing public tools like EfsPotato and PrintSpoofer to jump from a lower-level user context to the all-powerful SYSTEM account [[2](#ref-2)]. This two-stage process, automated by the Artex framework, allowed the attackers to rapidly convert a simple server flaw into full administrative control.
+
+The Artex tool itself represents a shift in the mechanics of cyberattacks. Described as an agentic AI offensive framework, Artex is capable of conducting multi-step operations autonomously [[6](#ref-6)]. Instead of a human hacker manually typing commands and waiting for responses, the AI agent likely performed the reconnaissance, vulnerability validation, exploit delivery, and post exploitation tasks in a continuous loop. The logs recovered from the exposed Artex instances revealed the tools ability to manage a large inventory of targets and execute attacks in parallel [[1](#ref-1)]. This automation explains how a single actor or small group could compromise over 80 government servers in less than 13 hours, a feat that would be logistically impossible for a human team to replicate in the same timeframe without similar automation [[2](#ref-2)].
+
+The reliance on classic ASP.NET is a crucial detail for understanding the victim profile. Many legacy government systems continue to run older versions of the.NET Framework and classic ASP.NET applications because rewriting them for modern architectures is costly and time-consuming. This technical debt created a large attack surface that the NemesIIS flaw could exploit. With hundreds of thousands of internet-facing IIS servers running this specific configuration, the potential pool of victims was vast [[2](#ref-2)]. The attackers did not need to craft custom exploits for each target; the universal nature of the flaw and the generic capability of the Artex tool meant that any unpatched server running the affected software stack was a viable target.
+
+## What remains unknown
+
+Despite the extensive analysis provided by security firms, several critical aspects of the incident remain unresolved. The full extent of the data exfiltration is not yet known. While there are indications that credentials and mailbox files were taken from agencies like NASA, investigators have not confirmed how deep the intrusions went across the entire spectrum of compromised organizations [[3](#ref-3)]. It is unclear whether the attackers accessed sensitive classified information, personally identifiable information of citizens, or operational data critical to national infrastructure. The silence from many of the victim agencies complicates the assessment, as few have officially commented on the specific details of the breaches or the data potentially lost [[3](#ref-3)].
+
+The identity of the threat actors also remains a subject of speculation rather than confirmation. Although the presence of Simplified Chinese in the tool logs points toward a specific linguistic origin, experts warn that this does not definitively prove the nationality or affiliation of the humans behind the keyboard [[2](#ref-2)]. It is possible that the language setting was a default configuration for the AI model or a deliberate false flag intended to mislead investigators. Without further forensic evidence linking the operation to a known state-sponsored group or criminal syndicate, the attribution remains incomplete. Additionally, it is not clear if the Artex tool was developed by the attackers themselves or if it is a commercial or open-source product that has fallen into malicious hands [[1](#ref-1)].
+
+Finally, the long-term implications for the affected systems are uncertain. While agencies like the Department of Energy and CISA have stated they are working to secure their systems, the persistence mechanisms employed by the attackers may not have been fully eradicated [[4](#ref-4)]. Given that the attackers achieved SYSTEM privileges, they could have installed rootkits or modified system binaries in ways that are difficult to detect. The true scope of the compromise may only become apparent in the coming weeks or months as forensic investigations deepen and as any dormant payloads potentially activate.
 ## References
 
-1. <a id="ref-1"></a>[Microsoft IIS Flaw Let AI Hackers Breach NASA And U.S. Nuclear Lab](https://hothardware.com/news/microsoft-iis-flaw-let-ai-hackers-breach-nasa-and-us-nuclear-lab), hothardware.com
-2. <a id="ref-2"></a>[AI-Powered Cyberattacks Hit Nearly 80 US Government Bodies: Report](https://www.outlookindia.com/international/ai-hacking-wave-nasa-us-government-microsoft-iis-cyberattack), outlookindia.com
-3. <a id="ref-3"></a>[Hackers Breach NASA and Nearly 80 More US Agencies](https://www.altcoinbuzz.io/hackers-nasa-microsoft-iis-flaw), altcoinbuzz.io
-4. <a id="ref-4"></a>[How AI helped hackers target NASA and 80 other US govt agencies](https://invezz.com/news/2026/12/14/how-ai-helped-hackers-target-nasa-and-80-other-us-govt-agencies/), invezz.com
-5. <a id="ref-5"></a>[Scores of US Government Sites Compromised by NemesIIS and ARTEX](https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/), infosecurity-magazine.com
-6. <a id="ref-6"></a>[Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/), microsoft.com
+1. <a id="ref-1"></a>[A fresh wave of AI-led hacks hit dozens of U.S. government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/), techcrunch.com
+2. <a id="ref-2"></a>[AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw](https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/), cybersecuritynews.com
+3. <a id="ref-3"></a>[Microsoft IIS Flaw Let AI Hackers Breach NASA And U.S. Nuclear Lab](https://hothardware.com/news/microsoft-iis-flaw-let-ai-hackers-breach-nasa-and-us-nuclear-lab), hothardware.com
+4. <a id="ref-4"></a>[Over 80 US Government Agencies, Including NASA, Targeted In AI Cyberattacks; Security Firms Say Hackers Exploited New Microsoft Flaw](https://www.freepressjournal.in/tech/over-80-us-government-agencies-including-nasa-targeted-in-ai-cyberattacks-security-firms-say-hackers-exploited-new-microsoft-flaw), freepressjournal.in
+5. <a id="ref-5"></a>[Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say](https://www.independent.co.uk/news/microsoft-hackers-london-delaware-reuters-b3102697.html), independent.co.uk
+6. <a id="ref-6"></a>[One of the most critical Windows vulnerabilities ever keeps getting hammered](https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/), arstechnica.com
 
 ## Related articles
 
@@ -52,7 +80,7 @@ Organizations should apply the Microsoft security update addressing [CVE-2026-14
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   "headline": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-  "datePublished": "2026-12-14",
+  "datePublished": "2026-12-15",
   "author": {
     "@type": "Organization",
     "name": "RedOracle"
@@ -61,6 +89,6 @@ Organizations should apply the Microsoft security update addressing [CVE-2026-14
     "@type": "Organization",
     "name": "RedOracle"
   },
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-15"
 }
 </script>
