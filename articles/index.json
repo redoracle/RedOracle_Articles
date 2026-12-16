@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:3fcc9928f6f8c1a16e76e6d794458a0d2294f950b60c6540936cd5762a717c4a",
-  "total": 531,
+  "revision": "sha256:ebaee1f70c5aea6f8cd7bcd9587bc17f65e3d4e2df80870c7894fb5419014cc7",
+  "total": 532,
   "articles": [
+    {
+      "slug": "cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks",
+      "file": "cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks.md",
+      "title": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks",
+      "description": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks",
+      "date": "2026-12-16",
+      "id": "cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks-2026-12-16",
+      "categories": [],
+      "tags": [
+        "2026",
+        "critical",
+        "exploited",
+        "123903",
+        "vulnerability",
+        "cisa",
+        "vmware",
+        "vcenter",
+        "attacks",
+        "severity"
+      ],
+      "url": "https://redoracle.com/News/cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks.html",
+      "image": "https://storage.googleapis.com/red_articles/cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks.avif",
+      "searchText": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks At a glance The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has warned that attackers are exploiting a critical VMware vCenter Server vulnerability that lets them bypass login checks without valid credentials. CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities (KEV) catalog on December 15, 2026, and set a December 18 deadline for federal civilian agencies to address it. The entry also requires forensic triage, an initial check for signs of compromise. Whether the vulnerability has been used in ransomware campaigns remains unknown. Broadcom disclosed the vulnerability on November 24 and assigned it a severity score of 9. Affected systems The vulnerability affects VMware Directory Service, known as vmdir, which supports vCenter's single sign-on (SSO) system. An attacker who can reach the affected service over the network can bypass authentication without an existing account or any action by a legitimate user. The attacker could then perform restricted directory operations, potentially creating an administrator account or accessing sensitive single sign-on information. The CVE record classifies the issue as improper authentication. The impact matters because vCenter gives administrators one place to manage multiple vCenter Server instances and related services. Vulnerability details VMware vCenter Vulnerability CVE-2026-123903 is a critical severity flaw that allows an unauthenticated attacker to bypass authentication checks and gain unauthorized access to the vCenter Server. The vulnerability is due to improper input validation in the vmdir service, which can be exploited by sending a specially crafted request. Successful exploitation could allow an attacker to create an administrator account, access sensitive information, or perform other restricted actions. Exploitation status CISA's listing changes the assessment of the vulnerability's exploitation status. The agency says it added the vulnerability based on evidence of real attacks, not merely because the issue received a critical score. This indicates that the vulnerability is actively being exploited in the wild, and organizations should take immediate action to mitigate the risk. Mitigation and detection To mitigate the risk of exploitation, VMware has released security updates for affected vCenter Server versions. The updates include patches for vCenter Server 9.1.2 for the 9.1 branch, 9.0.2.0300 for the 9.0 branch, and 8.0 Update 3m for the 8.0 branch. VMware Cloud Foundation 5.x customers should update to 5.2.5. Broadcom directs customers running affected VMware Telco Cloud Platform and Telco Cloud Infrastructure releases to KB463501. The vendor lists no workaround, so restricting access to the management network can reduce exposure while teams prepare to update, but it does not replace the patch. The December 18 deadline applies to federal civilian agencies covered by Binding Operational Directive 26-04. In its December 15 alert, CISA urged other organizations to prioritize vulnerabilities in the KEV catalog as well. Administrators should verify the installed vCenter build and give priority to servers that were reachable from untrusted networks. References 1. CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks, cybersecuritynews.com 2. This critical severity flaw in D-Link DSL gateway devices could allow for remote code execution, techradar.com 3. Google Patches Actively Exploited Pixel Modem Flaw Linked to Spyware Tradecraft, techtimes.com 4. Arista VeloCloud CVE-2026-16812: No Password Required to Own Your Enterprise WAN, techtimes.com 5. Citrix Patches Critical Zero Days Under Active Exploitation, infosecurity-magazine.com 6. Critical Gitea Vulnerability (CVE-2026-60004) Actively Exploited for Crypto Mining, Upgrade to 1.27.1 Now, webpronews.com Related articles - Attackers Target Unpatched Roundcube Servers With CVE-2026-48842 - Hackers now exploit critical Roundcube flaw in code injection attacks - Zyxel and Veeam Flaws Under Active Exploitation With Command and SYSTEM Access - Cyber Threats Roundup - CVE-2026-123039: Check Point Gateways Rooted, ESXi Wiped",
+      "readingTime": 3,
+      "contentHash": "sha256:60cc0bfc88509fa2b5e758f85df0bdc7be6bb1698e894b87f2186fb0fca7bebd"
+    },
     {
       "slug": "exploited-vite-dev-server-vulnerability-used-to-plant-backdoors-grab-ai",
       "file": "exploited-vite-dev-server-vulnerability-used-to-plant-backdoors-grab-ai.md",
