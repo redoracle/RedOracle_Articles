@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:20c370490955171cd44103dda3a19bb5013426e55c1fe9f5e488b8e156029e59",
-  "total": 548,
+  "revision": "sha256:8f0eb6822ec77fdc255d25a89913bfc389a8cf6825bb64f2caa3dafc51b746ae",
+  "total": 549,
   "articles": [
+    {
+      "slug": "ai-is-accelerating-cyberattacks-the-playbook-looks-familiar",
+      "file": "ai-is-accelerating-cyberattacks-the-playbook-looks-familiar.md",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "description": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "date": "2026-12-25",
+      "id": "ai-is-accelerating-cyberattacks-the-playbook-looks-familiar-2026-12-25",
+      "categories": [],
+      "tags": [
+        "cyberattacks",
+        "credentials",
+        "hackers",
+        "reported",
+        "november",
+        "stolen",
+        "2026",
+        "accelerating",
+        "okta",
+        "year"
+      ],
+      "url": "https://redoracle.com/News/ai-is-accelerating-cyberattacks-the-playbook-looks-familiar.html",
+      "image": "https://storage.googleapis.com/red_articles/ai-is-accelerating-cyberattacks-the-playbook-looks-familiar.avif",
+      "searchText": "AI is accelerating cyberattacks. The playbook looks familiar AI is accelerating cyberattacks. The playbook looks familiar At a glance AI is accelerating cyberattacks, and hackers are relying on old-school tricks like stolen credentials and phishing to do damage. [1], [2] What happened Okta reported that hackers used stolen credentials to target chipmakers and news organizations. [1] Check Point Software reported an average of 2,332 cyberattacks per organization per week in November 2026, up 16% year-over-year. [2] November 2026 saw a record 1,123 reported ransomware attacks, representing a 54% increase compared to November 2025. [3] Why it matters AI is accelerating cyberattacks, and hackers are relying on old-school tricks like stolen credentials and phishing to do damage. [1], [2] Technical details AI is accelerating cyberattacks, and hackers are relying on old-school tricks like stolen credentials and phishing to do damage. [1], [2] What defenders should do - Enable multifactor authentication - Use password generators - Keep software up to date - Take inventory of credentials and rotate them regularly [2] What remains unknown - The full extent of AI's role in accelerating cyberattacks - The effectiveness of new AI-driven defenses References 1. AI is accelerating cyberattacks. The playbook looks familiar, cnbc.com 2. AI accelerates cyberattacks as businesses face familiar threats, tradersunion.com 3. AI Is Making Hackers’ Work Easier as Cyberattacks Surge Worldwide, reporteri.net Related articles - Hackers target British firms with AI agents that find and exploit security flaws, experts warn - Florida cyber owner accused of misleading ransomware victims; firm charged $19M, secretly paid hackers $8M - Cyber Threats and Tools Weekly Insights - Claude Powered AI Extortion Across Seventeen Firms - Uncovering Microsoft Copilot's Security Flaw",
+      "readingTime": 2,
+      "contentHash": "sha256:431cdcf6536f4f64d4d2dc171afd9676a72ac1f8239d2ddac107b0fef105197e"
+    },
     {
       "slug": "bank-of-india-suspends-digital-banking-services-amid-cyberattack",
       "file": "bank-of-india-suspends-digital-banking-services-amid-cyberattack.md",
