@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:904b9306132f4e0fdb09130abb1299700aa4d226b8961c2dd2453f01de0f7421",
-  "total": 555,
+  "revision": "sha256:32bf25c557350aa7f8bb41051bcd3f455c5c425e5250aee0924cff83617a8917",
+  "total": 556,
   "articles": [
+    {
+      "slug": "roche-boots-up-response-protocols-as-it-becomes-latest-pharma-victim-of",
+      "file": "roche-boots-up-response-protocols-as-it-becomes-latest-pharma-victim-of.md",
+      "title": "Roche boots up response protocols as it becomes latest pharma victim of potential cyberattack",
+      "description": "Roche boots up response protocols as it becomes latest pharma victim of potential cyberattack",
+      "date": "2026-12-30",
+      "id": "roche-boots-up-response-protocols-as-it-becomes-latest-pharma-victim-of-2026-12-30",
+      "categories": [],
+      "tags": [
+        "roche",
+        "response",
+        "potential",
+        "cyberattack",
+        "group",
+        "cybersecurity",
+        "protocols",
+        "data",
+        "pharmaceutical",
+        "inception"
+      ],
+      "url": "https://redoracle.com/News/roche-boots-up-response-protocols-as-it-becomes-latest-pharma-victim-of.html",
+      "image": "https://storage.googleapis.com/red_articles/roche-boots-up-response-protocols-as-it-becomes-latest-pharma-victim-of.avif",
+      "searchText": "Roche boots up response protocols as it becomes latest pharma victim of potential cyberattack At a glance Swiss pharmaceutical group Roche has activated its cybersecurity incident response procedures following reports of a potential cyberattack involving sensitive company and personal information [1], [3]. The Basel based enterprise is working alongside internal cybersecurity experts and external specialists to investigate the suspected breach [1], [3]. While the company has acknowledged awareness of the reports, the scope and confirmation of whether systems were compromised or data was actually stolen remain under active investigation [1], [2]. What happened The situation unfolded after media reports surfaced indicating that hackers claimed on the dark web to have obtained a significant volume of data from Roche [1], [4]. The alleged data theft includes information relating to patients, employees, healthcare professionals, caregivers, and partners [2], [5]. In response to the claims, Roche stated that it activated its standard incident response protocols, deploying internal staff and outside specialists to examine the matter [2], [3]. Company representatives have emphasized that safeguarding the supply of medicines and diagnostics remains the top priority while the investigation proceeds [2], [3]. Confirmed impact A threat group operating under the name Inception claimed responsibility for the attack on a data leak site [2]. The group alleged that it stole 2.9 million patient records alongside data covering 172,000 healthcare workers, caregivers, and partners [2]. Attackers have sought ransom demands in connection with the harvested files, threatening to make the data public [5]. How the attack worked Okta researchers linked the threat group Inception to a threat cluster previously tracked as O-UNC-053 [2]. This cluster is associated with social engineering tactics and the ShinyHunters ecosystem [2]. What defenders should do The incident at Roche follows a broader pattern of cyberattacks targeting the pharmaceutical and medical technology sectors. Other prominent organizations targeted by cybercriminals include Novo, Amgen, Boston Scientific, McKesson, AstraZeneca, Stryker, and the UK Biobank [5]. Security professionals tracking these events note that such targeting highlights the vulnerability of the healthcare and pharmaceutical supply chain to extortion and data theft [5]. References 1. Roche Activates Cybersecurity Response Protocols Following Claims of Potential Data Breach, finance.yahoo.com 2. Roche Holding stock: Company investigates suspected cyberattack, ad-hoc-news.de 3. Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters, yahoo.com 4. Roche activates cyber incident response after hack claims, finance.yahoo.com 5. Roche hit by cyberattack, with hackers seeking ransom, pharmaphorum.com",
+      "readingTime": 2,
+      "contentHash": "sha256:2e09461f914d8d8b96df1d18b99da349fa666fa48199819894deb6043a71ac57"
+    },
     {
       "slug": "cybersecurity-predictions-for-2027-5-trends-to-watch",
       "file": "cybersecurity-predictions-for-2027-5-trends-to-watch.md",
