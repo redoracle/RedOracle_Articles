@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "source": "https://redoracle.com",
-  "revision": "sha256:c8ff9150eac3c1eb07a515600b11ed1bb3f70ef9a4bdac2dd927158d777a7b20",
-  "total": 557,
+  "revision": "sha256:a7b9bce8ba3e238fd6cecc349548188966c1b6067d6b303a840e448df96a75dd",
+  "total": 558,
   "articles": [
+    {
+      "slug": "how-to-protect-your-data-as-hackers-turn-to-ai",
+      "file": "how-to-protect-your-data-as-hackers-turn-to-ai.md",
+      "title": "How to protect your data as hackers turn to AI",
+      "description": "How to protect your data as hackers turn to AI",
+      "date": "2026-12-31",
+      "id": "how-to-protect-your-data-as-hackers-turn-to-ai-2026-12-31",
+      "categories": [],
+      "tags": [
+        "deepfake",
+        "using",
+        "scammers",
+        "minutes",
+        "public",
+        "hackers",
+        "2025",
+        "wbrc",
+        "password",
+        "managers"
+      ],
+      "url": "https://redoracle.com/News/how-to-protect-your-data-as-hackers-turn-to-ai.html",
+      "image": "https://storage.googleapis.com/red_articles/how-to-protect-your-data-as-hackers-turn-to-ai.avif",
+      "searchText": "How to protect your data as hackers turn to AI How to Protect Your Data as Hackers Turn to AI At a glance In Q1 2025, deepfake fraud cost an estimated $200 million globally. Scammers can create a convincing deepfake of a CEO using less than three minutes of public video and under $15 worth of software. AI tools allow attackers to produce polished, professional phishing messages in any language, tailored using public information about the target. Password managers are built into most web browsers, including Firefox and Chrome. What happened The rise of AI has significantly impacted the cybersecurity landscape. Hackers are now leveraging AI tools to create sophisticated deepfakes and phishing messages, making it increasingly difficult for individuals and organizations to distinguish between legitimate and fraudulent communications. Why it matters The use of AI in cyberattacks poses a significant threat to data security. Deepfakes can be used to impersonate CEOs and other high-ranking officials, potentially leading to financial losses and reputational damage. AI-powered phishing messages are more convincing than ever, increasing the likelihood of successful attacks. What defenders should do To protect against AI-powered cyberattacks, it's essential to: - Use password managers to create and store unique, strong passwords for each account. - Enable multi-factor authentication (MFA) whenever possible. - Be cautious of unsolicited messages and verify the sender's identity through a trusted channel. - Keep software and operating systems up to date to patch security vulnerabilities. - Educate employees about the risks of AI-powered phishing and deepfake attacks. Technical details AI tools like deepfake software and language models are being used by hackers to create realistic videos and messages that can deceive even the most vigilant individuals. These tools are constantly evolving, making it crucial for cybersecurity professionals to stay informed about the latest threats and develop effective countermeasures. [1] In Q1 2025, deepfake fraud cost an estimated $200 million globally. [2] Scammers can create a convincing deepfake of a CEO using less than three minutes of public video and under $15 worth of software. [3] AI tools allow attackers to produce polished, professional phishing messages in any language, tailored using public information about the target. [4] Password managers are built into most web browsers, including Firefox and Chrome. References 1. wbrc.com, wbrc.com 2. Scammers Can Deepfake Your CEO in Just 3 Minutes for $15, Here's How to Stop Them, entrepreneur.com 3. How Hackers Use Artifical Intelligence in Cyberattacks, opswat.com 4. How Hackers Are Using AI, and How to Protect Yourself - ser, services.dartmouth.edu Related articles - AI Unveils SQLite Vulnerability - Cybersecurity Breakthrough - Microsoft updates Zero Trust for AI with AI pillar and DevSecOps guidance - Uncovering Microsoft Copilot's Security Flaw - Uncovering the Nvidia GPU Smuggling Network - AI Cyberattacks Give Hackers A Faster, Cheaper Way To Target Businesses, How To Stay Safe",
+      "readingTime": 3,
+      "contentHash": "sha256:389ea10d16350f79d7ec04bbb601fd1755c67d19dea73de82ed8ef35fbe686a0"
+    },
     {
       "slug": "hackers-exploit-papercut-zero-day-flaws-to-take-over-business-print",
       "file": "hackers-exploit-papercut-zero-day-flaws-to-take-over-business-print.md",
